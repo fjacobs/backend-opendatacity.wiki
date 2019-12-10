@@ -1,4 +1,4 @@
-   RSocket
+RSocket info
 
   frame contents --
 
